@@ -1,4 +1,4 @@
-[img](recursos/pantallaInici.png)# PROJECTE IoT
+# PROJECTE IoT
 
 ## APLICACIÓ CONTRACK
 
@@ -10,7 +10,7 @@ Pantalla d'inici
 
 Introduir les dades proporcionades pel subministrador del servei
 
-![Pantalla Inici](![](ProjecteIoT/recursos/pantallaInici.png))
+![Pantalla Inici](![]https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaInici.png)
 
  
  
