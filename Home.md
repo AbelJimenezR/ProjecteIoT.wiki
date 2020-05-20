@@ -1,4 +1,4 @@
-# PROJECTE IoT
+[img](recursos/pantallaInici.png)# PROJECTE IoT
 
 ## APLICACIÓ CONTRACK
 
