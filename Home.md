@@ -10,7 +10,7 @@ Pantalla d'inici![](recursos/pantallaInici.png)
 
 Introduir les dades proporcionades pel subministrador del servei
 
-
+![](recursos/pantallaInici.png)
 
 
  
