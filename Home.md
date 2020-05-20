@@ -6,11 +6,11 @@ L'aplicació CONTRACK permet fer un seguiment geolocalitzat dels contenidors de 
 
 ## Manual d'usuari
 
-Pantalla d'inici
+Pantalla d'inici![](recursos/pantallaInici.png)
 
 Introduir les dades proporcionades pel subministrador del servei
 
-[](recursos/Captura de 2020-05-21 00-18-27.png)
+
 
 
  
