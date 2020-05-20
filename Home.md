@@ -13,6 +13,5 @@ Introduir les dades proporcionades pel subministrador del servei
 ![](recursos/Captura de 2020-05-21 00-18-27.png)
 
 
-
  
  
