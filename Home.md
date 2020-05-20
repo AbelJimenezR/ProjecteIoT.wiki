@@ -9,8 +9,7 @@ L'aplicació CONTRACK permet fer un seguiment geolocalitzat dels contenidors de 
 Pantalla d'inici
 
 Introduir les dades proporcionades pel subministrador del servei
-
-![Pantalla Inici](![]https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaInici.png)
+![Pantalla Inici](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaInici.png = 200X200)
 
  
  
