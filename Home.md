@@ -10,7 +10,9 @@ Pantalla d'inici
 
 Introduir les dades proporcionades pel subministrador del servei
 
-<img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaInici.png" width="400" height="300" display=block margin-left=auto margin-right=auto width= 50% />
+<p align="center">
+<img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaInici.png" width="400" height="300"/>
+</p>
 
  
  
