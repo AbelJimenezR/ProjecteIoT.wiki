@@ -10,7 +10,7 @@ Pantalla d'inici
 
 Introduir les dades proporcionades pel subministrador del servei
 
-![Pantalla Inici](![](recursos/pantallaInici.png))
+![Pantalla Inici](![](ProjecteIoT/recursos/pantallaInici.png))
 
  
  
