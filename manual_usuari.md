@@ -8,6 +8,8 @@ Introduir les dades proporcionades pel subministrador del servei
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaInici.png" width="400" height="300"/>
 </p>
 
+***
+
 **Pantalla principal**
 
 Un cop acreditats accedim a la pantalla principal de l'aplicació. Aquí trobarem una llista de tots els contenidors registrats que, en principi, estarà buida.
@@ -15,6 +17,8 @@ Un cop acreditats accedim a la pantalla principal de l'aplicació. Aquí trobare
 <p align="center">
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaPrincipal.png" width="400" height="300"/>
 </p>
+
+***
 
 **Pantalla nou contenidor**
 
@@ -30,6 +34,8 @@ Un cop afegit tornem a la pantalla principal i ja tindrem disponible el contenid
 <p align="center">
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaPrincipalContenidor.png" width="400" height="300"/>
 </p>
+
+***
 
 **Pantalla ubicació contenidor**
 
@@ -50,7 +56,10 @@ Un cop es rebin les dades podrem fer el seguiment del contenidor. En el cas de l
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/mapaContenidorLocalitzat.png" width="600" height="300"/>
 </p>
 
+***
+
 **Pantalla mapa**
+
 Un cop tenim el contenidor localitzat tenim dues opcions. 
 * **Nou transport.** Suposem que el nostre contenidor descarrega la benzina al Port de Barcelona i ja ha acabat el primer transport. Ara doncs, el carreguem amb gasoil i comencem un nou transport. L'identificador del transport s'actualitzarà automàticament.
 
@@ -60,15 +69,20 @@ Un cop tenim el contenidor localitzat tenim dues opcions.
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/mapaTransport2.png" width="400" height="300"/>
 </p>
 
-* **Veure ruta.** Amb aquesta opció podrem veure tot el recorregut que ha fet el contenidor durant un determinat transport. El contenidor "CT001" en el seu segon transport ha dut el gasoil fins a Tarragona. Aquesta és la ruta que ha seguit.
+* **Veure ruta.** Amb aquesta opció podrem veure tot el recorregut que ha fet el contenidor durant un determinat transport. 
+
+***
+
+**Pantalla ruta**
+
+El contenidor "CT001" en el seu segon transport ha dut el gasoil fins a Tarragona. Aquesta és la ruta que ha seguit.
 
 <p align="center">
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/mapaRutaTransport2.png" width="700" height="400"/>
 </p>
 *Les dades utilitzades per aquest exemple són orientatives.
 
-***
-**Pantalla ruta**
+<br></br>
 
 Fent clic sobre qualsevol dels marcadors de la ruta obtindrem la informació del contenidor en aquell moment.
 
