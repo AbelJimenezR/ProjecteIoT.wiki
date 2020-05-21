@@ -67,6 +67,8 @@ Un cop tenim el contenidor localitzat tenim dues opcions.
 </p>
 *Les dades utilitzades per aquest exemple són orientatives.
 
+***
+**Pantalla ruta**
 
 Fent clic sobre qualsevol dels marcadors de la ruta obtindrem la informació del contenidor en aquell moment.
 
@@ -74,3 +76,6 @@ Fent clic sobre qualsevol dels marcadors de la ruta obtindrem la informació del
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/mapaRutaTransport2.png" width="700" height="400"/>
 </p>
 
+El programa carregarà automàticament la ruta de l'últim transport. Podem veure les rutes de transports anteriors indicant el seu identificador a la casella "Cerca transport". 
+
+ 
