@@ -73,7 +73,7 @@ Un cop tenim el contenidor localitzat tenim dues opcions.
 Fent clic sobre qualsevol dels marcadors de la ruta obtindrem la informació del contenidor en aquell moment.
 
 <p align="center">
-<img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/mapaRutaTransport2.png" width="700" height="400"/>
+<img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/marcadorTransport2.png" width="700" height="400"/>
 </p>
 
 El programa carregarà automàticament la ruta de l'últim transport. Podem veure les rutes de transports anteriors indicant el seu identificador a la casella "Cerca transport". 
