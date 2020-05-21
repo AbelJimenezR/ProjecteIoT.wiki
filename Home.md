@@ -70,4 +70,12 @@ La gestió de les comunicacions es fa mitjançant node-red. És qui gestiona les
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoNodered.png" height="200" />
 </p>
 
+<br></br>
+<br></br>
+
+**Diagrama bàsic de funcionament**
+<p align="center"  >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/diagramaBasic.png" />
+</p>
+
 
