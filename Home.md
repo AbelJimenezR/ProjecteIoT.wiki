@@ -50,6 +50,24 @@ Els Lopy estan muntats sobre una placa on, a més, hi ha un sensor bme280, una p
 <p align="center"  >
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/placaMuntada.png" height="300" />
 </p>
+<br></br>
+<br></br>
 
+Les dades dels dispositius s'envien al backend de "The Things Network".
+<br></br>
+<br></br>
+<p align="center"  >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoTTN.jpeg" height="300" />
+</p>
+
+<br></br>
+<br></br>
+ 
+La gestió de les comunicacions es fa mitjançant node-red. És qui gestiona les peticions a la base de dades en funció del temes rebuts per mqtt.
+
+<br></br>
+<p align="center"  >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoNodered.png" height="200" />
+</p>
 
 
