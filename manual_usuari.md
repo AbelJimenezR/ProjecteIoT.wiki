@@ -54,7 +54,7 @@ Un cop es rebin les dades podrem fer el seguiment del contenidor. En el cas de l
 Un cop tenim el contenidor localitzat tenim dues opcions. 
 * **Nou transport.** Suposem que el nostre contenidor descarrega la benzina al Port de Barcelona i ja ha acabat el primer transport. Ara doncs, el carreguem amb gasoil i comencem un nou transport. L'identificador del transport s'actualitzarà automàticament.
 
-<p float="left">
+<p float="left" align="center">
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/nouTransport.png" width="200" height="300" />
 
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/mapaTransport2.png" width="400" height="300"/>
