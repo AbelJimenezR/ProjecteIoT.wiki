@@ -67,10 +67,10 @@ En rebre les dades, aquestes queden assignades a l'objecte contenidor correspone
 
 <p float="left" align="center">
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker1.png" width="300" height="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker1.png" width="200" height="200">
 </kbd>
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker.png" width="500" height="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker.png" width="400" height="200">
 </kbd>
 </p>
 
