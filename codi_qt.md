@@ -56,10 +56,10 @@ Amb la llista ja creada, quan cliquem sobre un dels seus elements es publica al 
 
 <p float="left" align="center">
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidorInici.png" width="450" height="200">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidorInici.png" width="350" height="200">
 </kbd>
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidor.png" width="400" height="200">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidor.png" width="300" height="200">
 </kbd>
 </p>
 
