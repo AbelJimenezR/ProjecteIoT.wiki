@@ -1,1 +1,51 @@
-xxx
+CONTRACK està programada amb el framework QT i fa servir qml per definir les interfícies d'usuari. 
+
+Estructura:
+<br></br>
+<br></br>
+<br></br>
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/estructura.png" width="200">
+</p>
+
+La classe contenidor és l'encarregada de crear la connexió mqtt. Aquí s'estableixen els paràmetres per la connexió amb el broker i els diferents temes de publicació i subscripció. Tant l'adreça del broker com el port estan definits de manera estàtica i no poden ser modificats per l'usuari. L'usuari tampoc pot modificar els temes de subscripció i publicació.
+
+En iniciar l'aplicació es demana a l'usuari un nom d'usuari i una contrasenya. Aquestes dades estan definides pel programador i podran ser modificades per l'usuari en futures versions. L'usuari i contrasenya facilitat serveix per realitzar la connexió amb el broker, que no accepta connexions anònimes. 
+
+La funció _setCredentials_ s'encarrega d'establir les dades introduïdes per l'usuari per realitzar la connexió.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/setCredentials.png" >
+</p>
+
+Un cop establerta la connexió, l'usuari publica al tema "demanaInici" que fa una crida a la base de dades per demanar el llistat de contenidors. En aquest punt també es fa la subscripció al tema "repContenidors" que rebrà la resposta de la consulta. 
+<p float="left" align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/demanaInici.png">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/subscribe.png">
+
+</p>
+
+La funció _subscribe_ per subscriuries als temes corresponents, rep com a paràmetre d'entrada una cadena de text amb el tema sol.licitat.
+
+
+Amb aquesta crida només es recuperen els identificadors dels contenidors i serveix per omplir la llista de contenidors disponibles en iniciar l'aplicació. En rebre resposta del broker recorrem el missatge amb un bucle for, afegim les dades a la llista que que el qml farà servir com a model i s'emet un senyal per notificar els canvis.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidors.png">
+</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
