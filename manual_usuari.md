@@ -1,6 +1,13 @@
 ## Manual d'usuari
 
-**Pantalla d'inici**
+* [Pantalla d'inici](#pantalla-inici)
+* [Pantalla principal](#pantalla-principal)
+* Pantalla
+* Pantalla
+* Pantalla
+
+
+### Pantalla inici
 
 Introduir les dades proporcionades pel subministrador del servei
 
@@ -10,7 +17,7 @@ Introduir les dades proporcionades pel subministrador del servei
 
 ***
 
-**Pantalla principal**
+### Pantalla principal
 
 Un cop acreditats accedim a la pantalla principal de l'aplicació. Aquí trobarem una llista de tots els contenidors registrats que, en principi, estarà buida.
 
