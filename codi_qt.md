@@ -35,8 +35,22 @@ Amb aquesta crida només es recuperen els identificadors dels contenidors i serv
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidors.png">
 </p>
 
+Amb la llista ja creada, quan cliquem sobre un dels seus elements es publica al tema "demanaContenidorInici" l'identificador del contenidor. Aquest identificador es fa servir com a paràmetre de consulta a la base de dades. També quedem subscrits als temes "repContenidorInici" i "repContenidor". El primer depèn directament de la resposta de la base de dades que retornarà l'últim registre trobat per aquell contenidor, és a dir, el més recent, mentre que el segon actualitzarà l'estat del contenidor quan es rebin noves dades des del dispositiu. Les noves dades també quedaran registrades a influxdb.
 
 
+<p float="left" align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidorInici.png" width="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidor.png" width="300">
+</p>
+
+
+Per traçar la ruta d'un contenidor publiquem al tema "demanaContenidorHistoric" l'dentificador del contenidor i el l'identificador del transport. Aquest dos paràmetres es fan servir per la corresponent consulta a la base de dades.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidors.png">
+</p>
+
+Tanmateix, quedem subscrits al tema "repContenidorHistoric" que rebrà la resposta de la base de dades i omplirà una llista que es farà servir com a model per omplir el "path" de _MapPolyline_. MapPolyline és una classe de qml que permet dibuixar una línia entre diferents coordenades.
 
 
 
