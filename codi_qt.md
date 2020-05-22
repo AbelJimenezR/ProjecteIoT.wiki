@@ -31,10 +31,10 @@ La funció _setCredentials_ s'encarrega d'establir les dades introduïdes per l'
 Un cop establerta la connexió, l'usuari publica al tema "demanaInici" que fa una crida a la base de dades per demanar el llistat de contenidors. En aquest punt també es fa la subscripció al tema "repContenidors" que rebrà la resposta de la consulta. 
 <p float="left" align="center">
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/demanaInici.png" width="400">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/demanaInici.png" width="400" height="200">
 </kbd>
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/subscribe.png" width="400">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/subscribe.png" width="400" height="200">
 <kbd>
 </p>
 
@@ -56,20 +56,21 @@ Amb la llista ja creada, quan cliquem sobre un dels seus elements es publica al 
 
 <p float="left" align="center">
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidorInici.png" width="450">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidorInici.png" width="450" height="200">
 </kbd>
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidor.png" width="400">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidor.png" width="400" height="200">
 </kbd>
 </p>
 
 En rebre les dades, aquestes queden assignades a l'objecte contenidor corresponent i el mapa es mostrarà d'acord a les dades rebudes. 
+
 <p float="left" align="center">
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker1.png" width="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker1.png" width="300" height="300">
 </kbd>
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker.png" width="500">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker.png" width="500" height="300">
 </kbd>
 </p>
 
@@ -81,10 +82,10 @@ Per traçar la ruta d'un contenidor publiquem al tema "demanaContenidorHistoric"
 
 <p float="left" align="center">
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/map.png" width="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/map.png" width="300" height="250">
 </kbd>
 <kbd>
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/polyline.png" width="350">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/polyline.png" width="350" height="250">
 </kbd>
 </p>
 
