@@ -5,7 +5,7 @@
 Introduir les dades proporcionades pel subministrador del servei
 
 <p align="center">
-<img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/pantallaInici.png" width="400" height="300"/>
+<img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesManual/pantallaInici.png" width="400" height="300"/>
 </p>
 
 ***
