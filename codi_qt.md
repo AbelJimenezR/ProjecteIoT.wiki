@@ -43,6 +43,19 @@ Amb la llista ja creada, quan cliquem sobre un dels seus elements es publica al 
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidor.png" width="300">
 </p>
 
+En rebre les dades, aquestes queden assignades a l'objecte contenidor corresponent i el mapa es mostrarà d'acord a les dades rebudes. 
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker1.png" width="300">
+</p>
+<p align="center">
+
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker2.png" width="300">
+
+</p>
+
+
+
+
 
 Per traçar la ruta d'un contenidor publiquem al tema "demanaContenidorHistoric" l'dentificador del contenidor i el l'identificador del transport. Aquest dos paràmetres es fan servir per la corresponent consulta a la base de dades. Tanmateix, quedem subscrits al tema "repContenidorHistoric" que rebrà la resposta de la base de dades i omplirà una llista que es farà servir com a model per omplir el "path" de _MapPolyline_. MapPolyline és una classe de qml que permet dibuixar una línia entre diferents coordenades.
 
