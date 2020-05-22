@@ -21,8 +21,8 @@ La funció _setCredentials_ s'encarrega d'establir les dades introduïdes per l'
 
 Un cop establerta la connexió, l'usuari publica al tema "demanaInici" que fa una crida a la base de dades per demanar el llistat de contenidors. En aquest punt també es fa la subscripció al tema "repContenidors" que rebrà la resposta de la consulta. 
 <p float="left" align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/demanaInici.png">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/subscribe.png">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/demanaInici.png" width="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/subscribe.png" width="300">
 
 </p>
 
