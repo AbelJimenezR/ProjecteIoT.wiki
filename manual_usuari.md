@@ -7,6 +7,8 @@
 * [Pantalla ruta](#pantalla-ruta)
 
 
+***
+
 ### Pantalla inici
 
 Introduir les dades proporcionades pel subministrador del servei
