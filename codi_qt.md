@@ -9,6 +9,8 @@ Estructura:
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/estructura.png" width="200">
 </p>
 
+***
+
 La classe contenidor és l'encarregada de crear la connexió mqtt. Aquí s'estableixen els paràmetres per la connexió amb el broker i els diferents temes de publicació i subscripció. Tant l'adreça del broker com el port estan definits de manera estàtica i no poden ser modificats per l'usuari. L'usuari tampoc pot modificar els temes de subscripció i publicació.
 
 En iniciar l'aplicació es demana a l'usuari un nom d'usuari i una contrasenya. Aquestes dades estan definides pel programador i podran ser modificades per l'usuari en futures versions. L'usuari i contrasenya facilitat serveix per realitzar la connexió amb el broker, que no accepta connexions anònimes. 
@@ -19,10 +21,12 @@ La funció _setCredentials_ s'encarrega d'establir les dades introduïdes per l'
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/setCredentials.png" >
 </p>
 
+***
+
 Un cop establerta la connexió, l'usuari publica al tema "demanaInici" que fa una crida a la base de dades per demanar el llistat de contenidors. En aquest punt també es fa la subscripció al tema "repContenidors" que rebrà la resposta de la consulta. 
 <p float="left" align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/demanaInici.png" width="300">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/subscribe.png" width="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/demanaInici.png" width="400">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/subscribe.png" width="400">
 
 </p>
 
@@ -35,29 +39,28 @@ Amb aquesta crida només es recuperen els identificadors dels contenidors i serv
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidors.png">
 </p>
 
+***
+
 Amb la llista ja creada, quan cliquem sobre un dels seus elements es publica al tema "demanaContenidorInici" l'identificador del contenidor. Aquest identificador es fa servir com a paràmetre de consulta a la base de dades. També quedem subscrits als temes "repContenidorInici" i "repContenidor". El primer depèn directament de la resposta de la base de dades que retornarà l'últim registre trobat per aquell contenidor, és a dir, el més recent, mentre que el segon actualitzarà l'estat del contenidor quan es rebin noves dades des del dispositiu. Les noves dades també quedaran registrades a influxdb.
 
 
 <p float="left" align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidorInici.png" width="300">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidor.png" width="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidorInici.png" width="450">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/repContenidor.png" width="400">
 </p>
 
 En rebre les dades, aquestes queden assignades a l'objecte contenidor corresponent i el mapa es mostrarà d'acord a les dades rebudes. 
-<p align="center">
+<p float="left" align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker1.png" width="300">
-</p>
-<p align="center">
-
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker2.png" width="300">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/mapMarker.png" width="500">
 
 </p>
 
+La propietat "marker" de MapQuickItem és l'encarregada de col·locar la imatge del marcador al lloc corresponent del mapa. 
 
+***
 
-
-
-Per traçar la ruta d'un contenidor publiquem al tema "demanaContenidorHistoric" l'dentificador del contenidor i el l'identificador del transport. Aquest dos paràmetres es fan servir per la corresponent consulta a la base de dades. Tanmateix, quedem subscrits al tema "repContenidorHistoric" que rebrà la resposta de la base de dades i omplirà una llista que es farà servir com a model per omplir el "path" de _MapPolyline_. MapPolyline és una classe de qml que permet dibuixar una línia entre diferents coordenades.
+Per traçar la ruta d'un contenidor publiquem al tema "demanaContenidorHistoric" l'dentificador del contenidor i el l'identificador del transport. Aquest dos paràmetres es fan servir per la corresponent consulta a la base de dades. Tanmateix, quedem subscrits al tema "repContenidorHistoric" que rebrà la resposta de la base de dades i omplirà una llista que es farà servir com a model per omplir el "path" de _MapPolyline_. _MapPolyline_ és una classe de qml que permet dibuixar una línia entre diferents coordenades.
 
 <p float="left" align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesCodiQt/map.png" width="300">
