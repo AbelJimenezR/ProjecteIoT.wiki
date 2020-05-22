@@ -4,7 +4,8 @@
   * [Codi QT](https://github.com/AbelJimenezR/ProjecteIoT/wiki/codi_qt)
 * [Node-Red](https://github.com/AbelJimenezR/ProjecteIoT/wiki/node_red)
 * [LoPy](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy)
-  * [TTGO](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttgo)
+  * [LoPy nano-gateway](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy_nanogateway)
+  * [ttgo](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttgo)
 
 
 
