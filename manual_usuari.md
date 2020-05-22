@@ -2,9 +2,9 @@
 
 * [Pantalla d'inici](#pantalla-inici)
 * [Pantalla principal](#pantalla-principal)
-* Pantalla
-* Pantalla
-* Pantalla
+* [Pantalla nou contenidor](#pantalla-nou-contenidor)
+* [Pantalla ubicació contenidor](#pantalla-ubicació-contenidor)
+* [Pantalla ruta](#pantalla-ruta)
 
 
 ### Pantalla inici
@@ -27,7 +27,7 @@ Un cop acreditats accedim a la pantalla principal de l'aplicació. Aquí trobare
 
 ***
 
-**Pantalla nou contenidor**
+### Pantalla nou contenidor
 
 Per afegir un nou contenidor cliquem el botó "Nou Contenidor".
 Cal introduir una matrícula pel nou contenidor, així com el producte que contindrà durant el seu primer transport.
@@ -44,7 +44,7 @@ Un cop afegit tornem a la pantalla principal i ja tindrem disponible el contenid
 
 ***
 
-**Pantalla ubicació contenidor**
+### Pantalla ubicació contenidor
 
 Si cliquem sobre el contenidor accedirem a les dades del mateix i la seva ubicació.
 
@@ -63,9 +63,6 @@ Un cop es rebin les dades podrem fer el seguiment del contenidor. En el cas de l
 <img src= "https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesManual/mapaContenidorLocalitzat.png" width="600" height="300"/>
 </p>
 
-***
-
-**Pantalla mapa**
 
 Un cop tenim el contenidor localitzat tenim dues opcions. 
 * **Nou transport.** Suposem que el nostre contenidor descarrega la benzina al Port de Barcelona i ja ha acabat el primer transport. Ara doncs, el carreguem amb gasoil i comencem un nou transport. L'identificador del transport s'actualitzarà automàticament.
@@ -80,7 +77,7 @@ Un cop tenim el contenidor localitzat tenim dues opcions.
 
 ***
 
-**Pantalla ruta**
+# Pantalla ruta
 
 El contenidor "CT001" en el seu segon transport ha dut el gasoil fins a Tarragona. Aquesta és la ruta que ha seguit.
 
