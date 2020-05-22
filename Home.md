@@ -9,10 +9,10 @@ Contrack està programat amb el framework QT i realitza les comunicacions via MQ
 <br></br>
 
 <p float="left" align="center"  >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoQt.png" width="200" height="200" />
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoLora.png"  />
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoInfluxdb.png" height="200" width="340" />
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoMQTT.png" height="200" width="200" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoQt.png" width="200" height="200" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoLora.png"  />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoInfluxdb.png" height="200" width="340" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoMQTT.png" height="200" width="200" />
 
 </p>
 <br></br>
@@ -25,13 +25,13 @@ Els dispositius emprats són uns LoPy de la marca Pycom que disposen de comunica
 <br></br>
 
 <p align="center"  >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoPycom.png" width="400" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoPycom.png" width="400" />
 </p>
 <br></br>
 <br></br>
 
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/lopy.jpg" height="200" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/lopy.jpg" height="200" />
 </p>
 
 
@@ -42,13 +42,13 @@ Els dispositius emprats són uns LoPy de la marca Pycom que disposen de comunica
 Els Lopy estan muntats sobre una placa on, a més, hi ha un sensor bme280, una pantalla OLED ssd1306(per fer proves) in mòdul GPS GY-NEO6MV2. Els dos primers es comuniquen pel bus I2C, mentre que el GPS ho fa per UART.
 
 <p align="center"  >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/components.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/components.png" />
 </p>
 <br></br>
 <br></br>
 
 <p align="center"  >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/placaMuntada.png" height="300" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/placaMuntada.png" height="300" />
 </p>
 <br></br>
 <br></br>
@@ -57,7 +57,7 @@ Les dades dels dispositius s'envien al backend de "The Things Network".
 <br></br>
 <br></br>
 <p align="center"  >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoTTN.jpeg" height="300" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoTTN.jpeg" height="300" />
 </p>
 
 <br></br>
@@ -67,7 +67,7 @@ La gestió de les comunicacions es fa mitjançant node-red. És qui gestiona les
 
 <br></br>
 <p align="center"  >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/logoNodered.png" height="200" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoNodered.png" height="200" />
 </p>
 
 <br></br>
@@ -75,7 +75,7 @@ La gestió de les comunicacions es fa mitjançant node-red. És qui gestiona les
 
 **Diagrama bàsic de funcionament**
 <p align="center"  >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/diagramaBasic.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/diagramaBasic.png" />
 </p>
 
 
