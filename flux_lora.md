@@ -9,6 +9,8 @@ Els missatges no són idèntics ja que el que s'envia a la base de dades no incl
 Per fer-ho més entenedor hem dividit el flux en dues parts.
 * [Flux Lora 1](#flux-lora-1)
 * [Flux Lora 2](#flux-lora-2)
+* [Funció join](#funció-join)
+
 
 ***
 
