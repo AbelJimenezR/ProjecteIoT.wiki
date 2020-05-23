@@ -6,23 +6,26 @@ El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï al
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidor.png" height="200">
 </p>
 *En aquesta fase del projecte tant el broker mqtt com la base de dades influxdb estan allotjats a un equip personal i funcionen de manera local.
+<br></br>
+<br></br>
 
-* [Node mqtt](#node-mqtt)
-* [Node json](#node-json)
-* [Node influxdb](#node-influxdb)
-* [Exemple de dades](#exemple-de-dades)
+
+<details><summary>Node Mqtt</summary>
 
 ***
 
-### Node Mqtt
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidorMqtt.png" height="250">
 
 *Pel funcionament en producció de l'aplicació només caldrà substituir el servidor local pel servidor final on 
 es trobi allotjat el servei node-red.
-***
 
-### Node json
+***
+</details>
+
+<details><summary>Node json</summary>
+
+***
 
 Realitza la conversió de manera automàtica.
 
@@ -31,16 +34,30 @@ Realitza la conversió de manera automàtica.
 
 ***
 
-### Node influxdb
+</details>
+
+<details><summary>Node influxdb</summary>
+
+***
+
 <p align="center" >
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidorInflux.png" height="250">
 
  <p size="200">*Pel funcionament en producció de l'aplicació només caldrà substituir el servidor local pel servidor final on es trobi allotjat el servei influxdb.</p>
 
+***
+
+</details>
+
+<details><summary>Exemple de dades</summary>
 
 ***
-### Exemple de dades
+
 Exemple de dades enviades per l'aplicació per crear un nou contenidor.
 <p align="center" >
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/exempleNouContenidor.png" height="100">
+
+***
+
+</details>
 
