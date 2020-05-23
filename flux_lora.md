@@ -50,13 +50,5 @@ Exemple de dades rebudes des d'un dispositiu.
 
 *** 
 
-### Exemple de resposta
-
-<p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxHistoricExemple.png" height="300"/>
-</p>
-
-***
-
 ## Flux Lora 2
 
