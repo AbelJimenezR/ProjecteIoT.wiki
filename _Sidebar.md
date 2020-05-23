@@ -3,11 +3,11 @@
   * [Manual d'usuari](https://github.com/AbelJimenezR/ProjecteIoT/wiki/manual_usuari)
   * [Codi QT](https://github.com/AbelJimenezR/ProjecteIoT/wiki/codi_qt)
 * [Node-Red](https://github.com/AbelJimenezR/ProjecteIoT/wiki/node_red)
-  * [Flux nou contenidor](https://github.com/AbelJimenezR/ProjecteIoT/wiki/node_red)
-  * [Flux llista inicial](https://github.com/AbelJimenezR/ProjecteIoT/wiki/node_red)
-  * [Flux obtenir contenidor](https://github.com/AbelJimenezR/ProjecteIoT/wiki/node_red)
-  * [Flux obtenir contenidor històric](https://github.com/AbelJimenezR/ProjecteIoT/wiki/node_red)
-  * [Flux Lora](https://github.com/AbelJimenezR/ProjecteIoT/wiki/node_red)
+  * [Flux nou contenidor](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_nou_contenidor)
+  * [Flux llista inicial](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_llista_inicial)
+  * [Flux obtenir contenidor](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_obtenir_contenidor)
+  * [Flux obtenir contenidor històric](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_obtenit_contenidor_historic)
+  * [Flux Lora](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_lora)
 
 
 * [Electrònica](https://github.com/AbelJimenezR/ProjecteIoT/wiki/electronica)
