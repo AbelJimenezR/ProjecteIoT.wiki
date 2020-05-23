@@ -33,5 +33,5 @@ El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï al
 
 Exemple de dades enviades per l'aplicació en crear un nou contenidor.
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/exempleNouContenidor.png" height="150">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/exempleNouContenidor.png" height="100">
 
