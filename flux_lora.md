@@ -132,7 +132,7 @@ Amb el switch ens quedarem només amb l'objecte "gateway" que és on es troben l
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSwitchMetadades.png" width="400"/>
 </p>
-La funció"Topic Time" ens retornarà la data i l'hora de la transmissió en format UTC.
+La funció "Topic Time" ens retornarà la data i l'hora de la transmissió en format UTC.
 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraFuncioTopicTime.png" width="400"/>
@@ -152,7 +152,11 @@ Agafem l'dentificador del contenidor, el passem a majúscules(TTN no permet que 
 ### Missatge final
 Agafem els topics i els valors obtinguts anteriorment per crear un únic missatge.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal1.png" width="400"/>
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal1.png" height="300"/>
+</p>
+I aquesta és la sortida
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal1Sortida.png" height="300"/>
 </p>
 
 ## Flux Lora 2
