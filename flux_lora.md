@@ -15,7 +15,7 @@ Per fer-ho més entenedor hem dividit el flux en dues parts.
 S'encarrega de rebre el missatge tramés per un dispositiu a través de Lora i manipular les dades per obtenir els valors desitjats i en el format apropiat.
 
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora1.png" 0"/>
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora1.png" />
 </p>
 
 <details><summary>Node mqtt</summary>
