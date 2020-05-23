@@ -92,9 +92,24 @@ TTN ens ha retornat el missatge que conté les dades enviades pel dispositiu Lop
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraConversió
 .png" width="400"/>
 </p>
-Node-red disposa d'un node per realitzar aquesta operació. 
-[Node-red base64](https://flows.nodered.org/node/node-red-node-base64)
+Node-red disposa d'un node per realitzar aquesta operació. [Node-red base64](https://flows.nodered.org/node/node-red-node-base64)
+Un cop decodificat, ja tornem a tenir el missatge tal qual el va enviar el dispositiu LoPy.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraPRDecodificat
+.png" width="400"/>
+</p>
+Ara cal transformar aquestes dades per obtenir un missatge una mica més entenedor per al conjunt d'éssers humans. Ho farem amb la següent funció.
 
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraBytesToString
+.png" width="400"/>
+</p>
+I aquesta és la sortida de la funció.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSortidaHextoString.png" width="400"/>
+</p>
+
+Amb el node "split" l'únic que fem es agafar els tres valors retornats per la funció anterior i separar-los per poder unir-los després de manera individual, amb altres valors, al missatge final que s'enviarà a l'aplicació i la base de dades.
 ***
 
 ## Flux Lora 2
