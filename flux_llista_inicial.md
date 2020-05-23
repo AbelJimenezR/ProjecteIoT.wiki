@@ -4,14 +4,12 @@ L'aplicació publica al tema "demanaInici" per realitzar una consulta a la base 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrfluxLlistaInicial.png" height="200">
 </p>
+<br></br>
+<br></br>
 
-
-* [Node consulta](#node-consulta)
-* [Exemple de dades](#exemple-de-dades)
+<details><summary>Node consulta</summary>
 
 ***
-
-### Node consulta
 
 La base de dades respondrà amb una llista dels identificadors de contenidors sense repetir.
 <p align="center">
@@ -20,10 +18,17 @@ La base de dades respondrà amb una llista dels identificadors de contenidors se
 
 ***
 
-### Exemple de dades
+</details>
+
+<details><summary>Exemple de dades</summary>
+
+***
 
 Exemple de dades obtingudes en resposta a la consulta.
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/exempleDemanaInici.png" height="300">
 </p>
 
+***
+
+</details>
