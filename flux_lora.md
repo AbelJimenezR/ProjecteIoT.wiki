@@ -197,7 +197,7 @@ Amb aquest node recuperem l'identificador de transport i el producte del conteni
 
 La funció "Prepara consulta" demana a la base de dades el producte i l'identificador de transport de l'últim registre del contenidor que ha enviat les dades a través de Lora.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal2Sortida.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraPreparaConsulta2.png" />
 </p>
 
 ***
@@ -211,7 +211,7 @@ La funció "Prepara consulta" demana a la base de dades el producte i l'identifi
 La consulta ens retorna un array que, a més, inclou el timestamp de la inserció a la base de dades. Per defecte totes les consultes a influxdb inclouen aquest camp. Amb el primer split ens quedem amb l'objecte que hi ha a la primera (i única) posició de l'array. Amb el segon, separem els valors de l'identificador de transport i el producte, que enviem al switch, per unir-los per separat al missatge final.
 Aquest és el resultat.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal2Sortida.png" />
 </p>
 
 ***
