@@ -218,6 +218,8 @@ Aquest és el resultat.
 
 </details>
 
+***
+
 ## Funció join
 Aquesta funció uneix els missatges rebuts en un de sol en parelles clau-valor i no retornarà res fins que no rebi totes les parts que se li especifiquin.
 <p align="center">
