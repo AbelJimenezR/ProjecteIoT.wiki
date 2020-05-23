@@ -6,3 +6,7 @@ Amb aquest flux recuperem un array de contenidors en funció de les variables pu
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxHistoric.png" width="700"/>
 </p>
 
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrHistoricPreparaConsulta.png" width="600"/>
+</p>
