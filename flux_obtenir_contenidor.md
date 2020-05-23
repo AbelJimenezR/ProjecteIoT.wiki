@@ -1,12 +1,4 @@
 # Flux obtenir contenidor
-
-* [Flux obtenir contenidor](#flux-obtenir-contenidor)
-* [Funció prepara consulta](#funcio-prepara-consulta)
-* [Node consulta](#node-consulta)
-* [Exemple de resposta](#exemple-de-resposta)
-
-***
-### Flux obtenir contenidor
 Aquest flux rep al tema "demanaContenidorInici" l'identificador d'un contenidor i el fa servir com a paràmetre en la consulta a la base de dades. Així aconseguim les dades per mostrar el contenidor al mapa en iniciar l'aplicació. 
 El mapa s'anirà actualitzant amb les dades del dispositiu corresponent a mida que vagin arribant. Aquesta actualització però, està controlada per un altre flux.
 
@@ -14,7 +6,12 @@ El mapa s'anirà actualitzant amb les dades del dispositiu corresponent a mida q
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrDemanaContenidorInici.png" width="600"/>
 </p>
 
- ***
+* [Funció prepara consulta](#funció-prepara-consulta)
+* [Node consulta](#node-consulta)
+* [Exemple de resposta](#exemple-de-resposta)
+
+***
+
 
 ### Funció prepara consulta
 
