@@ -23,6 +23,12 @@ S'encarrega de rebre el missatge tramés per un dispositiu a través de Lora i m
 * [Repartidor](#repartidor)
 * [Node switch](#node-switch)
 * [Conversió payload_raw](#conversió-payload_raw)
+* [Obtenir time](#obtenir-time)
+* [Topic Id](#topic-id)
+* [Missatge final](#missatge-final)
+
+
+
 
 
 
@@ -107,12 +113,47 @@ I aquesta és la sortida de la funció.
 
 Amb el node "split" l'únic que fem es agafar els tres valors retornats per la funció anterior i separar-los per poder unir-los després de manera individual, amb altres valors, al missatge final que s'enviarà a l'aplicació i la base de dades.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSplit1
-.png" width="400"/>
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSplit1.png" width="400"/>
 </p>
 
+***
+### Obtenir time
+A les metadades que rebem del missatge de Lora s'hi troben l'hora i la data exacta en que s'ha realitzat la transmissió. Farem servir aquestes dades doncs, per determinar la data i l'hora de la darrera localització d'aquest contenidor.
+ <p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMetadades.png" width="400"/>
+</p>
+La funció "Repartidor Metadades" agafa l'objecte metadata rebut del switch en format json i en separa els elements, retornant per a cada un d'ells una parella clau-valor, on clau serà el "topic" i valor el "payload". 
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nfFluxLoraRepartidorMetadades.png" width="400"/>
+</p>
+
+Amb el switch ens quedarem només amb l'objecte "gateway" que és on es troben les dades que ens interessen.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSwitchMetadades.png" width="400"/>
+</p>
+La funció"Topic Time" ens retornarà la data i l'hora de la transmissió en format UTC.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraFuncioTopicTime.png" width="400"/>
+</p>
+Posteriorment, aquest valor s'unirà al missatge final.
 
 ***
+
+### Topic ID
+Agafem l'dentificador del contenidor, el passem a majúscules(TTN no permet que els identificadors comencin per majúscules) i el retornem per unir al missatge final.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraTopicId.png" width="400"/>
+</p>
+
+***
+
+### Missatge final
+Agafem els topics i els valors obtinguts anteriorment per crear un únic missatge.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal1.png" width="400"/>
+</p>
 
 ## Flux Lora 2
 
