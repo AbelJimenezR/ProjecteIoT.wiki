@@ -27,3 +27,10 @@ El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï al
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidorInflux.png" height="250">
 
  <p size="200">*Pel funcionament en producció de l'aplicació només caldrà substituir el servidor local pel servidor final on es trobi allotjat el servei influxdb.</p>
+
+
+***
+
+Exemple de dades que s'envien a influxdb.
+<p align="center" >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrExempleDades.png" height="250">
