@@ -181,7 +181,7 @@ Agafem els topics i els valors obtinguts anteriorment per crear un únic missatg
 </p>
 I aquesta és la sortida
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal1Sortida.png" height="300"/>
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal1Sortida.png" />
 </p>
 </details>
 
