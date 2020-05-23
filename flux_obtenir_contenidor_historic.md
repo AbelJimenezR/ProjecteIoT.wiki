@@ -5,14 +5,9 @@ Amb aquest flux recuperem un array de contenidors en funció de les variables pu
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxHistoric.png" width="700"/>
 </p>
 
-* [Funció prepara consulta](#funció-prepara-consulta)
-* [Node consulta](#node-consulta)
-* [Exemple de resposta](#exemple-de-resposta)
+<details><summary>Funció prepara consulta</summary>
 
-
- ***
-
-### Funció prepara consulta
+***
 
 La funció "Prepara consulta" agafa l'identificador del contenidor i l'identificador del transport publicat per l'aplicació i crea una consulta vàlida per a influxdb amb els dos valors com a condició de cerca. El resultat l'emmagatzema a "msg.query".
 
@@ -22,7 +17,11 @@ La funció "Prepara consulta" agafa l'identificador del contenidor i l'identific
 
 ***
 
-### Node Consulta
+</details>
+
+<details><summary>Node Consulta</summary>
+
+***
 
 El node "consulta" realitza la petició a la base de dades amb la sentència preparada a la funció "Prepara Consulta"
 
@@ -32,8 +31,16 @@ El node "consulta" realitza la petició a la base de dades amb la sentència pre
 
 *** 
 
-### Exemple de resposta
+</details>
+
+<details><summary>Exemple de resposta</summary>
+
+***
 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxHistoricExemple.png" height="300"/>
 </p>
+
+***
+
+</details>
