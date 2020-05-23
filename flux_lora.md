@@ -20,6 +20,10 @@ S'encarrega de rebre el missatge tramés per un dispositiu a través de Lora i m
 
 * [Node mqtt](#node-mqtt)
 * [Dades rebudes](#dades-rebudes)
+* [Repartidor](#repartidor)
+* [Node switch](#node-switch)
+
+
 
 ***
 
@@ -40,6 +44,8 @@ L'usuari ha de ser l'identificador del projecte creat a TTN i el password el fac
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora1Mqtt3.png" width="400"/>
 </p>
 
+***
+
 ### Dades rebudes
 
 Exemple de dades rebudes des d'un dispositiu.
@@ -48,7 +54,32 @@ Exemple de dades rebudes des d'un dispositiu.
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraDadesRebudes.png" width="400"/>
 </p>
 
+Totes aquestes dades són les que es reben en cada transmissió Lora. D'entre totes elles cal destacar el "payload_raw". Aquí és on es troba el missatge enviat pel dispositiu, en el nostre cas, temperatura, latitud i longitud. 
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraPayloadRaw.png" width="400"/>
+</p>
+
+TTN envia el "payload_raw" codificat en base 64, ja que alguns sistemes podrien llegir de manera incorrecte el missatge en cadena de bytes interpretant salts de línia on no corresponen.  
+
 *** 
+### Repartidor
+La funció repartidor agafa l'objecte missatge rebut del dispositiu en format json i en separa els elements, retornant per a cada un d'ells una parella clau-valor, on clau serà el "topic" i valor el "payload".
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraRepartidor.png" width="400"/>
+</p>
+
+Sortida de la funció "Repartidor"
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSortidaRepartidor.png" width="400"/>
+</p>
+
+***
+
+### Node switch
+
+
+***
 
 ## Flux Lora 2
 
