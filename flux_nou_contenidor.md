@@ -1,3 +1,13 @@
+# Flux nou contenidor
+* [Flux nou contenidor](#flux-nou-contenidor)
+* [Node mqtt](#node-mqtt)
+* [Node json](#node-json)
+* [Node influxdb](#node-influxdb)
+* [Exemple de dades](#exemple-de-dades)
+
+
+***
+
 ### Flux nou contenidor
 El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï alguna dada. L'aplicació empaqueta les dades en format json i després les converteix en un array de bytes per a la seva transmissió. En rebre-les, node-red les converteix en un objecte json i les envia a la base de dades.
 
@@ -8,21 +18,24 @@ El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï al
 <br></br>
 <br></br>
 
-* **Node Mqtt**
+***
+
+### Node Mqtt
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidorMqtt.png" height="250">
 
-  *Pel funcionament en producció de l'aplicació només caldrà substituir el servidor local pel servidor final on 
-   es trobi allotjat el servei node-red.
+*Pel funcionament en producció de l'aplicació només caldrà substituir el servidor local pel servidor final on 
+es trobi allotjat el servei node-red.
+***
 
-* **Node json**
+### Node json
 
-  Realitza la conversió de manera automàtica.
+Realitza la conversió de manera automàtica.
 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidorJson.png" height="250">
 
-* **Node influxdb**
+### Node influxdb
 <p align="center" >
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidorInflux.png" height="250">
 
@@ -30,8 +43,8 @@ El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï al
 
 
 ***
-
-Exemple de dades enviades per l'aplicació en crear un nou contenidor.
+### Exemple de dades
+Exemple de dades enviades per l'aplicació per crear un nou contenidor.
 <p align="center" >
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/exempleNouContenidor.png" height="100">
 
