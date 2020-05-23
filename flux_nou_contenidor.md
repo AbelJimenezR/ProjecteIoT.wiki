@@ -31,6 +31,7 @@ El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï al
 
 ***
 
-Exemple de dades que s'envien a influxdb.
+Exemple de dades enviades per l'aplicació en crear un nou contenidor.
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrExempleDades.png" height="250">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrExempleDades.png" height="150">
+
