@@ -22,6 +22,8 @@ S'encarrega de rebre el missatge tramés per un dispositiu a través de Lora i m
 * [Dades rebudes](#dades-rebudes)
 * [Repartidor](#repartidor)
 * [Node switch](#node-switch)
+* [Conversió payload_raw](#conversió-payload_raw)
+
 
 
 
@@ -77,7 +79,20 @@ Sortida de la funció "Repartidor"
 ***
 
 ### Node switch
+Distribueix els valors obtinguts de la funció "Repartidor" en funció del topic especificat.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSwitch
+.png" width="400"/>
+</p>
 
+***
+### Conversió payload_raw
+TTN ens ha retornat el missatge que conté les dades enviades pel dispositiu Lopy codificades en base 64. Cal doncs descodificar-les.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraConversió
+.png" width="400"/>
+</p>
+Node-red disposa d'un node per realitzar aquesta operació. [Node base64](https://flows.nodered.org/node/node-red-node-base64)
 
 ***
 
