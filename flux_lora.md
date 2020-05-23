@@ -92,7 +92,8 @@ TTN ens ha retornat el missatge que conté les dades enviades pel dispositiu Lop
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraConversió
 .png" width="400"/>
 </p>
-Node-red disposa d'un node per realitzar aquesta operació. [Node base64](https://flows.nodered.org/node/node-red-node-base64)
+Node-red disposa d'un node per realitzar aquesta operació. 
+[Node-red base64](https://flows.nodered.org/node/node-red-node-base64)
 
 ***
 
