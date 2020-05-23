@@ -18,31 +18,15 @@ S'encarrega de rebre el missatge tramés per un dispositiu a través de Lora i m
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora1.png" 0"/>
 </p>
 
-* [Node mqtt](#node-mqtt)
-* [Dades rebudes](#dades-rebudes)
-* [Repartidor](#repartidor)
-* [Node switch](#node-switch)
-* [Conversió payload_raw](#conversió-payload_raw)
-* [Obtenir time](#obtenir-time)
-* [Topic Id](#topic-id)
-* [Missatge final](#missatge-final)
-
-
-
-
-
-
+<details><summary>Node mqtt</summary>
 
 ***
 
-### Node mqtt
 Aquí és on s'ha de configurar la connexió amb Lora. El broker ha de ser el que apareix a l'exemple següent.
 Pel que fa al topic, en primer lloc hem d'especificar l'identificador de l'aplicació creda a TTN, seguida de la paraula "devices" i a continuació l'identificador del dispositiu creat a TTN. Per rebre els missatges de qualsevol dispositiu fem servir el símbol "#".
 
-
 <p float="left" align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora1Mqtt1.png" height="250"/>
-
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora1Mqtt2.png" height="250"/>
 </p>
 
@@ -54,23 +38,32 @@ L'usuari ha de ser l'identificador del projecte creat a TTN i el password el fac
 
 ***
 
-### Dades rebudes
+</details>
+
+
+
+<details><summary>Dades rebudes</summary>
+
+***
 
 Exemple de dades rebudes des d'un dispositiu.
-
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraDadesRebudes.png" height="300"/>
 </p>
-
 Totes aquestes dades són les que es reben en cada transmissió Lora. D'entre totes elles cal destacar el "payload_raw". Aquí és on es troba el missatge enviat pel dispositiu, en el nostre cas, temperatura, latitud i longitud. 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraPayloadRaw.png" />
 </p>
-
 TTN envia el "payload_raw" codificat en base 64, ja que alguns sistemes podrien llegir de manera incorrecte el missatge en cadena de bytes interpretant salts de línia on no corresponen.  
 
-*** 
-### Repartidor
+***
+
+</details>
+
+<details><summary>Repartidor</summary>
+
+***
+
 La funció repartidor agafa l'objecte missatge rebut del dispositiu en format json i en separa els elements, retornant per a cada un d'ells una parella clau-valor, on clau serà el "topic" i valor el "payload".
 
 <p align="center">
@@ -84,14 +77,26 @@ Sortida de la funció "Repartidor"
 
 ***
 
-### Node switch
+</details>
+
+
+<details><summary>Node switch</summary>
+
+***
+
 Distribueix els valors obtinguts de la funció "Repartidor" en funció del topic especificat.
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSwitch.png" width="400"/>
 </p>
 
 ***
-### Conversió payload_raw
+
+</details>
+
+<details><summary>Conversió payload_raw</summary>
+
+***
+
 TTN ens ha retornat el missatge que conté les dades enviades pel dispositiu Lopy codificades en base 64. Cal doncs descodificar-les.
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraConversi%C3%B3.png" width="400"/>
@@ -117,7 +122,13 @@ Amb el node "split" l'únic que fem es agafar els tres valors retornats per la f
 </p>
 
 ***
-### Obtenir time
+
+</details>
+
+<details><summary>Obtenir data i hora</summary>
+
+***
+
 A les metadades que rebem del missatge de Lora s'hi troben l'hora i la data exacta en que s'ha realitzat la transmissió. Farem servir aquestes dades doncs, per determinar la data i l'hora de la darrera localització d'aquest contenidor.
  <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMetadades.png" width="400"/>
@@ -141,7 +152,13 @@ Posteriorment, aquest valor s'unirà al missatge final.
 
 ***
 
-### Topic ID
+</details>
+
+
+<details><summary>Topic ID</summary>
+
+***
+
 Agafem l'dentificador del contenidor, el passem a majúscules(TTN no permet que els identificadors comencin per majúscules) i el retornem per unir al missatge final.
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraTopicId.png" width="400"/>
@@ -149,7 +166,12 @@ Agafem l'dentificador del contenidor, el passem a majúscules(TTN no permet que 
 
 ***
 
-### Missatge final
+</details>
+
+<details><summary>Missatge final</summary>
+
+***
+
 Agafem els topics i els valors obtinguts anteriorment per crear un únic missatge.
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal1.png" height="300"/>
@@ -158,6 +180,9 @@ I aquesta és la sortida
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal1Sortida.png" height="300"/>
 </p>
+</details>
+
+***
 
 ## Flux Lora 2
 
