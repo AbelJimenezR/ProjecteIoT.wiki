@@ -185,4 +185,14 @@ I aquesta és la sortida
 ***
 
 ## Flux Lora 2
+Amb aquest node recuperem l'identificador de transport i el producte del contenidor sol·licitat. 
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora2.png" />
+</p>
 
+<details><summary>Prepara Consulta</summary>
+La funció "Prepara consulta" demana a la base de dades el producte i l'identificador de transport de l'últim registre del contenidor que ha enviat les dades a través de Lora.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora2PreparaConsulta.png" />
+</p>
+</details>
