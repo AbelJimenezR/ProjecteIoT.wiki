@@ -1,6 +1,7 @@
 # Flux Lora
 
-Aquest flux és l'encarregat de gestionar les dades que els diferents dispositius envien a través de Lora. 
+Aquest flux és l'encarregat de gestionar les dades que els diferents dispositius envien a través de Lora. Cada cop que arriba un nou missatge aquest es processa i, d'una banda es publica la resposta per actualitzar l'aplicació en temps real, i de l'altra es guarden les dades a influxdb.
+Els missatges no són idèntics ja que el que s'envia a la base de dades no inclou la data i hora. 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora.png" />
 </p>
@@ -196,20 +197,21 @@ Amb aquest node recuperem l'identificador de transport i el producte del conteni
 
 La funció "Prepara consulta" demana a la base de dades el producte i l'identificador de transport de l'últim registre del contenidor que ha enviat les dades a través de Lora.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora2PreparaConsulta.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraMissatgeFinal2Sortida.png" />
 </p>
 
 ***
 
 </details>
 
-<details><summary>Prepara Consulta</summary>
+<details><summary>Missatge final</summary>
 
 ***
 
-La consulta ens retorna un array que, a més, inclou el timestamp de la inserció a la base de dades. Per defecte totes les consultes a influxdb inclouen aquest camp. Amb el primer split ens quedem amb l'objecte que hi ha a la primera (i única) posició de l'array. Amb el segon, separem els valors de l'identificador de transport i el producte per unir-los per separat al missatge final.
+La consulta ens retorna un array que, a més, inclou el timestamp de la inserció a la base de dades. Per defecte totes les consultes a influxdb inclouen aquest camp. Amb el primer split ens quedem amb l'objecte que hi ha a la primera (i única) posició de l'array. Amb el segon, separem els valors de l'identificador de transport i el producte, que enviem al switch, per unir-los per separat al missatge final.
+Aquest és el resultat.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora2PreparaConsulta.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLora.png" />
 </p>
 
 ***
