@@ -116,7 +116,7 @@ Ara cal transformar aquestes dades per obtenir un missatge una mica més entened
 </p>
 I aquesta és la sortida de la funció.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSortidaHextoString.png" width="400"/>
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrFluxLoraSortidaHextoString.png" />
 </p>
 
 Amb el node "split" l'únic que fem es agafar els tres valors retornats per la funció anterior i separar-los per poder unir-los després de manera individual, amb altres valors, al missatge final que s'enviarà a l'aplicació i la base de dades.
