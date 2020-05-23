@@ -4,5 +4,9 @@ Node-red és emprat per realitzar la gestió de les connexions entre el disposit
 
 
 * [Flux nou contenidor](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_nou_contenidor)
+* [Flux llista inicial](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_llista_inicial)
+* [Flux obtenir contenidor](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_obtenir_contenidor)
+* [Flux obtenir contenidor històric](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_obtenit_contenidor_historic)
+* [Flux Lora](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_lora)
 ***
 
