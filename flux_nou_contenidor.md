@@ -1,22 +1,16 @@
 # Flux nou contenidor
-* [Flux nou contenidor](#flux-nou-contenidor)
-* [Node mqtt](#node-mqtt)
-* [Node json](#node-json)
-* [Node influxdb](#node-influxdb)
-* [Exemple de dades](#exemple-de-dades)
 
-
-***
-
-### Flux nou contenidor
 El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï alguna dada. L'aplicació empaqueta les dades en format json i després les converteix en un array de bytes per a la seva transmissió. En rebre-les, node-red les converteix en un objecte json i les envia a la base de dades.
 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidor.png" height="200">
 </p>
 *En aquesta fase del projecte tant el broker mqtt com la base de dades influxdb estan allotjats a un equip personal i funcionen de manera local.
-<br></br>
-<br></br>
+
+* [Node mqtt](#node-mqtt)
+* [Node json](#node-json)
+* [Node influxdb](#node-influxdb)
+* [Exemple de dades](#exemple-de-dades)
 
 ***
 
@@ -34,6 +28,8 @@ Realitza la conversió de manera automàtica.
 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesNodered/nrNouContenidorJson.png" height="250">
+
+***
 
 ### Node influxdb
 <p align="center" >
