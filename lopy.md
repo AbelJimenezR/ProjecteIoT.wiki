@@ -3,7 +3,8 @@
 * [Introducció](#introducció)
 * [Actualització firmware](#actualització-firmware)
 * [Programa principal](#programa-principal)
-
+* [Lora ABP](#abp)
+* [Lora OTAA](#otaa)
 
 ***
 
@@ -67,7 +68,7 @@ _pycom-fwtool-cli -v -p /port del dispositiu/ flash -t /ruta on es troba el firm
 
 ***
 
-# Programa principal
+### Programa principal
 El programa que permet comunicar el LoPy amb Lora enviant la temperatura i la localització té la següent estructura.
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/lopyPrincipal.png" width="500"/>
@@ -86,6 +87,8 @@ El sensor i la pantalla oled es comuniquen pel bus I2C mentre que el gps ho fa p
 
 A continuació es prepara la connexió amb Lora. Aquesta connexió es pot realitzar de dues maneres diferents, OTAA i ABP. El codi per a cada tipus de connexió varia lleugerament. 
 
+***
+
 ### ABP
 
 <p align="center">
@@ -98,6 +101,8 @@ Els paràmetres necessaris per a poder realitzar la connexió ABP són dev_addr,
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/configPy.png" width="500"/>
 </p>
+
+***
 
 ### OTAA
 
