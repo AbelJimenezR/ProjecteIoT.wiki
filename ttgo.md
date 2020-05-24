@@ -1,6 +1,7 @@
 # TTGO
-Ttgo és un altre dispositiu amb connexió Lora i a diferència de LoPy es programa amb l'[IDE d'Arduino](https://www.arduino.cc/en/Main/Software). 
-[Codis](https://github.com/AbelJimenezR/ProjecteIoT/tree/master/recursos/ttgo)
+Ttgo és un altre dispositiu amb connexió Lora i a diferència de LoPy es programa amb l'[IDE d'Arduino](https://www.arduino.cc/en/Main/Software).
+<br></br> 
+[Codis](https://github.com/AbelJimenezR/ProjecteIoT/tree/master/ttgo)
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttgo/ttgopinout.jpg" />
 </p>
