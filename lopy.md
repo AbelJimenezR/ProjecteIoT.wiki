@@ -84,7 +84,7 @@ El sensor i la pantalla oled es comuniquen pel bus I2C mentre que el gps ho fa p
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/auxiliars.png" width="500"/>
 </p>
 
-A continuació es prepara la connexió amb Lora. Aquesta connexió es pot realitzar de dues maneres diferents OTAA i ABP. El codi per a cada tipus de connexió varia lleugerament. 
+A continuació es prepara la connexió amb Lora. Aquesta connexió es pot realitzar de dues maneres diferents, OTAA i ABP. El codi per a cada tipus de connexió varia lleugerament. 
 
 ### ABP
 
