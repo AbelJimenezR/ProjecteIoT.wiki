@@ -15,6 +15,14 @@ LoPy és un mòdul de comunicació programable dissenyat per la companyia Pycom.
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/lopy.jpg" width="300"/>
 </p>
 
+Per poder programar el mòdul LoPy necessitarem una placa on connectar-lo. Pycom comercialitza aquest tipus de plaques, però també se'n poden fer servir d'altres tipus.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/placaMuntada2.png" width="500"/>
+</p>
+
+
+
 Diagrames:
 - [Pinout LoPy](https://docs.pycom.io/gitbook/assets/lopy-pinout.pdf).
 - [Placa d'expansió](https://github.com/jordibinefa/IoT_ttnCat/blob/master/iot_01.pdf)
