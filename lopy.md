@@ -2,6 +2,8 @@
 
 * [Introducció](#introducció)
 * [Actualització firmware](#actualització-firmware)
+* [Programa principal](#programa-principal)
+
 
 ***
 
@@ -65,3 +67,14 @@ _pycom-fwtool-cli -v -p /port del dispositiu/ flash -t /ruta on es troba el firm
 
 ***
 
+# Programa principal
+El programa que permet comunicar el LoPy amb Lora enviant la temperatura i la localització té la següent estructura.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/lopyPrincipal.png" width="500"/>
+</p>
+
+L'arxiu boot.py és el primer que llegeix el dispositiu en iniciar-se. Està buit perquè no el necessitem.
+A l'arxiu main.py, el segon arxiu que llegeix el dispositiu en iniciar-se conté el codi principal per l'execució del programa.
+
+EL primer que fa és iniciar els dispositius auxiliars. El sensor bme280, la pantalla oled ssd1306 i el gps GY-NV6M2
+***
