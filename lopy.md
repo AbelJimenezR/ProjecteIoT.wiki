@@ -5,6 +5,7 @@
 * [Programa principal](#programa-principal)
   * [Lora ABP](#abp)
   * [Lora OTAA](#otaa)
+  * Transmissió de dades(#transmissió-de-dades)
 
 ***
 
@@ -112,6 +113,8 @@ La principal diferència entre OTAA i ABP és que en la primera es fa una petici
 </p>
 
 ***
+
+### Transmissió de dades
 
 La resta de codi és un bucle infinit que llegeix les dades del sensor i del gps i les prepara per la transmissió, impressió en pantalla i visualització a la pantalla oled. L'enviament de les dades només es realitzarà si el gps està rebent una localització vàlida. 
 L'arxiu tools.py conté una funció que rep els valors del gps i el bme280 i retorna un array de bytes adeqüat per a la transmissió via Lora.
