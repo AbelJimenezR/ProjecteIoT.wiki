@@ -117,6 +117,11 @@ La principal diferència entre OTAA i ABP és que en la primera es fa una petici
 ### Transmissió de dades
 
 La resta de codi és un bucle infinit que llegeix les dades del sensor i del gps i les prepara per la transmissió, impressió en pantalla i visualització a la pantalla oled. L'enviament de les dades només es realitzarà si el gps està rebent una localització vàlida. 
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/mainWhile.png" width="500"/>
+</p>
+
 L'arxiu tools.py conté una funció que rep els valors del gps i el bme280 i retorna un array de bytes adeqüat per a la transmissió via Lora.
 
 <p align="center">
