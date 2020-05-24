@@ -5,7 +5,7 @@
 * [Programa principal](#programa-principal)
   * [Lora ABP](#abp)
   * [Lora OTAA](#otaa)
-  * Transmissió de dades(#transmissió-de-dades)
+  * [Transmissió de dades](#transmissió-de-dades)
 
 ***
 
@@ -99,6 +99,7 @@ En aquest codi cal destacar les línies destinades als canals. Degut a problemes
 
 Els paràmetres necessaris per a poder realitzar la connexió ABP són dev_addr, nwk_swkey i app_swkey, tots tres ens són donats per TTN en fer el registre del dispositiu i estan definits a l'arxiu config.py. Aquest arxiu també conté els valors TX, RX i baudrate per a la inicialització del gps i els valors per a la connexió OTAA.
 
+_config.py_
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/configPy.png" width="500"/>
 </p>
