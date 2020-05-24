@@ -3,8 +3,8 @@
 * [Introducció](#introducció)
 * [Actualització firmware](#actualització-firmware)
 * [Programa principal](#programa-principal)
-* [Lora ABP](#abp)
-* [Lora OTAA](#otaa)
+  * [Lora ABP](#abp)
+  * [Lora OTAA](#otaa)
 
 ***
 
