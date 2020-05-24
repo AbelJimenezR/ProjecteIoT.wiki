@@ -1,0 +1,41 @@
+# LoPy
+
+LoPy és un mòdul de comunicació programable dissenyat per la companyia Pycom. És capaç d'establir comunicacions via wifi, bluetooth i Lora. El llenguatge de programació emprat és Micropython. Es pot consultar la seva API [aquí](http://docs.micropython.org/en/latest/).
+<br></br>
+<br></br>
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/lopy.jpg" width="300"/>
+</p>
+
+Aquest és el [pinout](https://docs.pycom.io/gitbook/assets/lopy-pinout.pdf) del LoPy.
+
+### Actualització firmware
+El primer pas abans de programar el mòdul és actualitzar el firmware a l'última versió. Amb l'actualització del firmware també s'actualitza la versió de Micropython, fet que permet l'accés a totes les biblioteques. Val a dir però, que amb la darrera versió del firmware, la 1.20.2.rc7, ha estat impossible la posada en funcionament del dispositiu amb el programari necessari. Finalment s'ha optat per fer servir la versió 1.20.0.rc13.
+
+Per poder actualitzar el dispositiu cal descarregar l'eina que Pycom posa a disposició dels usuaris [en aquest enllaç](https://docs.pycom.io/gettingstarted/installation/firmwaretool/).
+Existeixen versions per Windows, Mac i Linux. Les dues primeres funcionen sense problema, però la versió per a Linux no és operativa en mode interfície gràfica, al menys sobre un debian 10. És per això que l'actualització del firmware s'ha realitzat per terminal. Els firmwares es poden descarregar des d'aquesta [pàgina](https://software.pycom.io/downloads/pybytes/LoPy.html)
+
+Si treballem amb Linux, per poder comunicar-nos amb el dispositiu pel port usb, hem d'afegir l'usuari al grup dialout.
+
+_sudo usermod -a -G dialout $USER_
+ 
+Un cop descarregat el firmware desitjat i connectat el dispositiu a l'ordinador executem _pycom-fwtool-cli list_ per obtenir-ne el port.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/updateFirm1.jpg" width="300"/>
+</p>
+
+Ara ja el tenim ubicat però encara falta una altre pas per poder actualitzar el dispositiu. L'hem d'iniciar en mode bootloader. Per fer això hem de connectar els pins GND i G23. Algunes plaques disposen d'un botó per a realitzar aquesta operació, en el nostre cas però, haurem de canviar de posició un jumpaer.
+
+
+
+procedim a l'actualització. Aquest procés serveix tant per fer upgrade com per fer downgrade. 
+
+_pycom-fwtool-cli -v -p /port del dispositiu/ flash -t /ruta on es troba el firmware_/
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/updateFirm2.jpg" width="300"/>
+</p>
+
+
+
