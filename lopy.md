@@ -74,7 +74,24 @@ El programa que permet comunicar el LoPy amb Lora enviant la temperatura i la lo
 </p>
 
 L'arxiu boot.py és el primer que llegeix el dispositiu en iniciar-se. Està buit perquè no el necessitem.
+
 A l'arxiu main.py, el segon arxiu que llegeix el dispositiu en iniciar-se conté el codi principal per l'execució del programa.
 
-EL primer que fa és iniciar els dispositius auxiliars. El sensor bme280, la pantalla oled ssd1306 i el gps GY-NV6M2
+EL primer que fa és iniciar els dispositius auxiliars. El sensor bme280, la pantalla oled ssd1306 i el gps GY-NEO6MV2. El funcionament d'aquests tres elements depèn de les biblioteques bm280.py, ssd1306.py i micropyGPS.py respectivament i que, per tant, s'han d'importar.
+
+El sensor i la pantalla oled es comuniquen pel bus I2C mentre que el gps ho fa per UART per tant hem de fer la importació d'aquestes dues classes. 
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/auxiliars.png" width="500"/>
+</p>
+
+A continuació es prepara la connexió amb Lora. Aquesta connexió es pot realitzar de dues maneres diferents OTAA i ABP. El codi per a cada tipus de connexió varia lleugerament. En primer lloc veiem el codi per connexió ABP.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/loraABP.png" width="500"/>
+</p>
+Els paràmetres necessaris per a poder realitzar aquest tipus de connexió són dev_addr, nwk_swkey i app_swkey, tots tres ens són donats per TTN en fer el registre del dispositiu.
+
+En aquest codi cal destacar les línies destinades als canals. Degut a problemes de cobertura Lora, la majoria de proves s'han realitzat mitjançant un segon LoPy com a nano-gateway. El nano-gateway només permet comunicacions per un únic canal, per això els canals afegits tenen tots la mateixa freqüencia. Amb una comunicació amb un gateway normal no caldrien les línies de codi de la 40 a la 47.
+
+La resta de codi és un bucle infinit que llegeix les dades del sensor i del gps i les prepara per la transmissió, imprssió en pantalla i visualització a la pantalla oled. L'enviament de les dades només es realitzarà si el gps està rebent una localització vàlida.
+ 
 ***
