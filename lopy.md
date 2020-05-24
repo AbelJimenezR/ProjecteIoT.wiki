@@ -7,6 +7,8 @@
   * [Lora OTAA](#otaa)
   * [Transmissió de dades](#transmissió-de-dades)
 * [Prova de funcionament](#prova-de-funcionament)
+* [Codi LoPy](https://github.com/AbelJimenezR/ProjecteIoT/tree/master/LoPy)
+
 
 ***
 
