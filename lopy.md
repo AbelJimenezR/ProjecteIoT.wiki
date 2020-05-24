@@ -84,17 +84,27 @@ El sensor i la pantalla oled es comuniquen pel bus I2C mentre que el gps ho fa p
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/auxiliars.png" width="500"/>
 </p>
 
-A continuació es prepara la connexió amb Lora. Aquesta connexió es pot realitzar de dues maneres diferents OTAA i ABP. El codi per a cada tipus de connexió varia lleugerament. En primer lloc veiem el codi per connexió ABP.
-<p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/loraABP.png" width="500"/>
-</p>
+A continuació es prepara la connexió amb Lora. Aquesta connexió es pot realitzar de dues maneres diferents OTAA i ABP. El codi per a cada tipus de connexió varia lleugerament. 
 
 ### ABP
 
-Els paràmetres necessaris per a poder realitzar aquest tipus de connexió són dev_addr, nwk_swkey i app_swkey, tots tres ens són donats per TTN en fer el registre del dispositiu.
-
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/loraABP.png" width="500"/>
+</p>
 En aquest codi cal destacar les línies destinades als canals. Degut a problemes de cobertura Lora, la majoria de proves s'han realitzat mitjançant un segon LoPy com a nano-gateway. El nano-gateway només permet comunicacions per un únic canal, per això els canals afegits tenen tots la mateixa freqüencia. Amb una comunicació amb un gateway normal no caldrien les línies de codi de la 40 a la 47.
 
-La resta de codi és un bucle infinit que llegeix les dades del sensor i del gps i les prepara per la transmissió, imprssió en pantalla i visualització a la pantalla oled. L'enviament de les dades només es realitzarà si el gps està rebent una localització vàlida.
- 
+Els paràmetres necessaris per a poder realitzar la connexió ABP són dev_addr, nwk_swkey i app_swkey, tots tres ens són donats per TTN en fer el registre del dispositiu i estan definits a l'arxiu config.py. Aquest arxiu també conté els valors TX, RX i baudrate per a la inicialització del gps.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/configPy.png" width="500"/>
+</p>
+
+La resta de codi és un bucle infinit que llegeix les dades del sensor i del gps i les prepara per la transmissió, impressió en pantalla i visualització a la pantalla oled. L'enviament de les dades només es realitzarà si el gps està rebent una localització vàlida.
+
+# Tools
+L'arxiu tools.py conté una funció que rep els valors del gps i el bme280 i retorna un array de bytes adeqüat per a la transmissió via Lora.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/toolsPy.png" width="500"/>
+</p>
 ***
