@@ -11,7 +11,7 @@ LoPy és un mòdul de comunicació programable dissenyat per la companyia Pycom.
 Diagrames:
 - [Pinout LoPy](https://docs.pycom.io/gitbook/assets/lopy-pinout.pdf).
 - [Placa d'expansió](https://github.com/jordibinefa/IoT_ttnCat/blob/master/iot_01.pdf)
-- USB UART(https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/usbUart.png)
+- [USB UART](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/usbUart.png)
 
 Software per treballar amb aquest dispositiu:
 - [Pycom firmware tool](https://docs.pycom.io/gettingstarted/installation/firmwaretool/): Utilitat per actualitzar els dispositius pycom.
