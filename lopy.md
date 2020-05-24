@@ -6,7 +6,7 @@
   * [Lora ABP](#abp)
   * [Lora OTAA](#otaa)
   * [Transmissió de dades](#transmissió-de-dades)
-* [Prova de funcionament](#prova-de-funcionament
+* [Prova de funcionament](#prova-de-funcionament)
 
 ***
 
