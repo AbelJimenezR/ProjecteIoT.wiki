@@ -72,7 +72,7 @@ _pycom-fwtool-cli -v -p /port del dispositiu/ flash -t /ruta on es troba el firm
 ### Programa principal
 El programa que permet comunicar el LoPy amb Lora enviant la temperatura i la localització té la següent estructura.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/lopyPrincipal.png" width="500"/>
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/lopyPrincipal.png" width="300"/>
 </p>
 
 L'arxiu boot.py és el primer que llegeix el dispositiu en iniciar-se. Està buit perquè no el necessitem.
@@ -125,6 +125,7 @@ La resta de codi és un bucle infinit que llegeix les dades del sensor i del gps
 
 L'arxiu tools.py conté una funció que rep els valors del gps i el bme280 i retorna un array de bytes adeqüat per a la transmissió via Lora.
 
+_tools.py_
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/toolsPy.png" width="500"/>
 </p>
