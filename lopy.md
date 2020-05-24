@@ -93,11 +93,20 @@ A continuació es prepara la connexió amb Lora. Aquesta connexió es pot realit
 </p>
 En aquest codi cal destacar les línies destinades als canals. Degut a problemes de cobertura Lora, la majoria de proves s'han realitzat mitjançant un segon LoPy com a nano-gateway. El nano-gateway només permet comunicacions per un únic canal, per això els canals afegits tenen tots la mateixa freqüencia. Amb una comunicació amb un gateway normal no caldrien les línies de codi de la 40 a la 47.
 
-Els paràmetres necessaris per a poder realitzar la connexió ABP són dev_addr, nwk_swkey i app_swkey, tots tres ens són donats per TTN en fer el registre del dispositiu i estan definits a l'arxiu config.py. Aquest arxiu també conté els valors TX, RX i baudrate per a la inicialització del gps.
+Els paràmetres necessaris per a poder realitzar la connexió ABP són dev_addr, nwk_swkey i app_swkey, tots tres ens són donats per TTN en fer el registre del dispositiu i estan definits a l'arxiu config.py. Aquest arxiu també conté els valors TX, RX i baudrate per a la inicialització del gps i els valors per a la connexió OTAA.
 
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/configPy.png" width="500"/>
 </p>
+
+### OTAA
+
+La principal diferència entre OTAA i ABP és que en la primera es fa una petició de connexió al gateway i si és acceptada, aquest respon assignant una adreça pel dispositiu, mentre que en la connexió ABP la adreça és fixa i s'ha d'especificar en la petició de connexió. Aquesta diferència es tradueix al codi de la següent manera.
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/loraOtaa.png" width="500"/>
+</p>
+
+***
 
 La resta de codi és un bucle infinit que llegeix les dades del sensor i del gps i les prepara per la transmissió, impressió en pantalla i visualització a la pantalla oled. L'enviament de les dades només es realitzarà si el gps està rebent una localització vàlida.
 
@@ -107,4 +116,5 @@ L'arxiu tools.py conté una funció que rep els valors del gps i el bme280 i ret
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesLopy/toolsPy.png" width="500"/>
 </p>
+
 ***
