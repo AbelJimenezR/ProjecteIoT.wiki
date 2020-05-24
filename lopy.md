@@ -5,7 +5,7 @@
 
 ***
 
-## Introducció
+### Introducció
 
 LoPy és un mòdul de comunicació programable dissenyat per la companyia Pycom. És capaç d'establir comunicacions via wifi, bluetooth i Lora. El llenguatge de programació emprat és Micropython. Es pot consultar la seva API [aquí](http://docs.micropython.org/en/latest/).
 <br></br>
