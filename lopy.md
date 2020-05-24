@@ -6,6 +6,7 @@
   * [Lora ABP](#abp)
   * [Lora OTAA](#otaa)
   * [Transmissió de dades](#transmissió-de-dades)
+* [Prova de funcionament](#prova-de-funcionament
 
 ***
 
@@ -131,3 +132,5 @@ _tools.py_
 </p>
 
 ***
+
+### Prova de funcionament
