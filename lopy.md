@@ -26,11 +26,14 @@ Un cop descarregat el firmware desitjat i connectat el dispositiu a l'ordinador 
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/updateFirm1.jpg" width="300"/>
 </p>
 
-Ara ja el tenim ubicat però encara falta una altre pas per poder actualitzar el dispositiu. L'hem d'iniciar en mode bootloader. Per fer això hem de connectar els pins GND i G23. Algunes plaques disposen d'un botó per a realitzar aquesta operació, en el nostre cas però, haurem de canviar de posició un jumpaer.
+Ara ja el tenim ubicat però encara falta una altre pas per poder actualitzar el dispositiu. L'hem d'iniciar en mode bootloader. Per fer això hem de connectar els pins GND i G23(P2). Algunes plaques disposen d'un botó per a realitzar aquesta operació, en el nostre cas però, haurem de canviar de posició un jumper.
+
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/updateFirm1.jpg" width="300"/>
+</p>
 
 
-
-procedim a l'actualització. Aquest procés serveix tant per fer upgrade com per fer downgrade. 
+Ara sí, connectem el dispositiu a l'ordinador, premem el botó reset(no hi ha pèrdua, només en té un) i procedim a l'actualització. Aquest procés serveix tant per fer upgrade com per fer downgrade. 
 
 _pycom-fwtool-cli -v -p /port del dispositiu/ flash -t /ruta on es troba el firmware_/
 <p align="center">
