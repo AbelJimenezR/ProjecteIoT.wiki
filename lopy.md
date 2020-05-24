@@ -8,7 +8,14 @@ LoPy és un mòdul de comunicació programable dissenyat per la companyia Pycom.
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/lopy.jpg" width="300"/>
 </p>
 
-Aquest és el [pinout](https://docs.pycom.io/gitbook/assets/lopy-pinout.pdf) del LoPy.
+Diagrames:
+- [Pinout LoPy](https://docs.pycom.io/gitbook/assets/lopy-pinout.pdf).
+- [Placa d'expansió](https://github.com/jordibinefa/IoT_ttnCat/blob/master/iot_01.pdf)
+
+Software per treballar amb aquest dispositiu:
+- [Pycom firmware tool](https://docs.pycom.io/gettingstarted/installation/firmwaretool/): Utilitat per actualitzar els dispositius pycom.
+- [Visual Studio Code](https://code.visualstudio.com/) i Pymark: Pymark és un plugin creat per Pycom per facilitar la programació dels seus dispositius. Està disponible per Atom i per Visual Studio Code.
+
 
 ### Actualització firmware
 El primer pas abans de programar el mòdul és actualitzar el firmware a l'última versió. Amb l'actualització del firmware també s'actualitza la versió de Micropython, fet que permet l'accés a totes les biblioteques. Val a dir però, que amb la darrera versió del firmware, la 1.20.2.rc7, ha estat impossible la posada en funcionament del dispositiu amb el programari necessari. Finalment s'ha optat per fer servir la versió 1.20.0.rc13.
