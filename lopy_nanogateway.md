@@ -18,6 +18,9 @@ Els codis són els que estan publicats a la pàgina de Pycom que ens proporciona
 
 Per poder registrar un gateway a TTN l'hem d'identificar de manera unívoca. La solució proposada per Pycom és la següent.
 La línia 4 del codi llegeix la MAC del router i la línia 6 agafa aquesta mac i construeix un identificador pel nano_gateway amb els tres primer bytes de la mac, seguit per dos bytes introduïts pel programador, i els tres últims bytes de la MAC. 
+<p align="center">
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/nanoGateway/euiGateway.png" />
+</p>
 
 Introduïm les credencials d'accés al router on connectarem el nano_gateway a les línies 14 i 15.
 
