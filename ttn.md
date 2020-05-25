@@ -77,3 +77,12 @@ També podem afegir com a dades adicionals la localització del nostre nano-gate
 ***
 
 ### Visualització de dades
+A l'apartat data de l'aplicació podem visualitzar els paquets enviats i rebuts pel dispositiu.
+<p align="center" >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/devicesDades.png" width="500" />
+</p>
+
+A l'apartat traffic del gateway podem visualitzar els paquest enviats i rebuts gestionats pel nano-gateway.
+<p align="center" >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/gatewayDades.png" width="500" />
+</p>
