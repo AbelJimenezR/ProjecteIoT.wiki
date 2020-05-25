@@ -62,7 +62,7 @@ Amb el dispositiu creat podem accedir a la seva configuració per modificar el m
 Si disposem del nostre propi gateway o nano-gateway i el volem fer servir amb TTN l'haurem de registrar al backend.
 
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearGateway.png" width="500" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearGateway.png" width="600" />
 </p>
 
 A "Gateway EUI" haurem d'introduir les dades proporcionades pel dispositiu LoPy que farem servir com a [nano-gateway](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy_nanogateway) i marcar la casella "I'm using the legacy packet forwarder".
@@ -71,7 +71,7 @@ A Frequency Plan triarem Europa.
 
 També podem afegir com a dades adicionals la localització del nostre nano-gateway i especificar si la seva ubicació és interior o exterior.
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearGateway2.png" width="500" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearGateway2.png" width="600" />
 </p>
 
 ***
@@ -79,10 +79,10 @@ També podem afegir com a dades adicionals la localització del nostre nano-gate
 ### Visualització de dades
 A l'apartat data de l'aplicació podem visualitzar els paquets enviats i rebuts pel dispositiu.
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/devicesDades.png" width="500" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/devicesDades.png" width="600" />
 </p>
 
 A l'apartat traffic del gateway podem visualitzar els paquest enviats i rebuts gestionats pel nano-gateway.
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/gatewayDades.png" width="500" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/gatewayDades.png" width="600" />
 </p>
