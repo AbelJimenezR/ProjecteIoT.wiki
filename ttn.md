@@ -15,24 +15,25 @@ The Things Network és una xarxa de dades d'Internet de les coses que utilitza l
 * **Backend:** Enruta missatges des dels Nodes a l'Aplicació correcta, d’anada i tornada.
 * **Aplicació:** Es connecta als servidors de The Things Network per rebre’n missatges i enviar-los als diferents nodes.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/esquema.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/esquema.png" width="500"/>
 </p>
 
 ***
 ### Nova aplicació
 
-Per poder connectar-se a la xarxa LoraWan el primer que s'ha de fer és crear un compte d'usuari a [thethingsnetwork.org](https://www.thethingsnetwork.org/). Un cop el tenim creat podem accedir a la consola per crear aplicacions i gateways.
-Començarem creant una aplicació. 
+Per poder connectar-se a la xarxa LoraWan el primer que s'ha de fer és crear un compte d'usuari a [thethingsnetwork.org](https://www.thethingsnetwork.org/). Un cop el tenim creat podem accedir a la consola per crear aplicacions i gateways. Començarem creant una aplicació. 
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp1.png" width="500"/>
 </p>
+
 Només caldrà que omplim els dos primers camps. La id serà el nom que identifiqui el projecte.
+
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp2.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp2.png" width="500" />
 </p>
 Ja tenim la nostra aplicació creada.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp3.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp3.png" width="500"/>
 </p>
 
 ***
@@ -41,20 +42,28 @@ Ja tenim la nostra aplicació creada.
 
 Ara toca registrar un nou dispositiu. Per fer-ho ens dirigim a la secció "Devices"
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp4.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp4.png" width="500"/>
 </p>
 L'únic camp que hem d'omplir és el d'identificador del dispositiu. Aquest nom ha de ser el mateix que fem servir a l'aplicació per identificar els contenidors.
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp5.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp5.png" width="500" />
 </p>
 
 Amb el dispositiu creat podem accedir a la seva configuració per modificar el mètode de connexió. Podem triar entre ABP i OTAA. A la vista general del dispositiu trobarem tots els paràmetres necessaris per connectar els dispositius físics amb el backend.
 <p align="center" >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp6.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp6.png" width="500"/>
 </p>
 
 ***
 
 ### Nou gateway
+Si disposem del nostre propi gateway o nano-gateway i el volem fer servir amb TTN l'haurem de registrar al backend.
+
+<p align="center" >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearGateway.png" width="500" />
+</p>
+
+A "Gateway EUI" haurem d'introduir les dades proporcionades pel dispositiu LoPy que farem servir com a nano-gateway.
+
 
 ***
