@@ -21,10 +21,10 @@ Aquest dispositiu s'ha fet servir per fer proves obtenint els mateixos resultats
 
 ***
 
-### credentials.h
+### credentials
 
 ***
 
-### pinMapping.h
+### pinMapping
 
 ***
