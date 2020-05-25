@@ -1,5 +1,13 @@
 # The Things Network
 
+* [Introducció](#introducció)
+* [Nova aplicació](#nova-aplicació)
+* [Nou dispositiu(#nou-dispositiu]
+
+***
+
+### Introducció
+
 The Things Network és una xarxa de dades d'Internet de les coses que utilitza la tecnologia de xarxa LoraWan per proporcionar connectivitat sense fils de baixa potència i llarg abast. A grans trets, els components que en formen part són els següents:
 * **Nodes:** Són els dispositius que recullen dades i les envien amb una senyal de ràdio. En aquest projecte els nodes són els dispositius LoPy.
 * **Gateways:** Són les antenes que reben i envien dades als nodes. Aquestes antenes estan connectades a internet i es comuniquen amb els servidors de The Things Network.
@@ -8,6 +16,9 @@ The Things Network és una xarxa de dades d'Internet de les coses que utilitza l
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/esquema.png" />
 </p>
+
+***
+### Nova aplicació
 
 Per poder connectar-se a la xarxa LoraWan el primer que s'ha de fer és crear un compte d'usuari a [thethingsnetwork.org](https://www.thethingsnetwork.org/). Un cop el tenim  reat podem accedir a la consola per crear aplicacions i gateways.
 Començarem creant una aplicació. 
@@ -22,6 +33,11 @@ Ja tenim la nostra aplicació creada.
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp3.png" />
 </p>
+
+***
+
+### Nou dispositiu 
+
 Ara toca registrar un nou dispositiu. Per fer-ho ens dirigim a la secció "Devices"
 <p align="center" >
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp4.png" />
@@ -35,4 +51,6 @@ Amb el dispositiu creat podem accedir a la seva configuració per modificar el m
 <p align="center" >
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearApp6.png" />
 </p>
+
+***
 
