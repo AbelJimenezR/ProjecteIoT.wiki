@@ -1,4 +1,5 @@
 # Flux Lora
+[Codi](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/NodeRed/flux_lora.json)
 
 Aquest flux és l'encarregat de gestionar les dades que els diferents dispositius envien a través de Lora. Cada cop que arriba un nou missatge aquest es processa i, d'una banda es publica la resposta per actualitzar l'aplicació en temps real, i de l'altra es guarden les dades a influxdb.
 Els missatges no són idèntics ja que el que s'envia a la base de dades no inclou la data i hora. 
