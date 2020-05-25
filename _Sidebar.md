@@ -15,6 +15,6 @@
     * [GY-NEO6VM2](https://github.com/AbelJimenezR/ProjecteIoT/wiki/gy_neo6vm2)
   * [LoPy nano-gateway](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy_nanogateway)
   * [ttgo](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttgo)
-*[TTN - The Things Network](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttn)
+* [TTN - The Things Network](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttn)
 
 
