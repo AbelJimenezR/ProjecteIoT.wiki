@@ -100,6 +100,7 @@ A continuació es prepara la connexió amb Lora. Aquesta connexió es pot realit
 En aquest codi cal destacar les línies destinades als canals. Degut a problemes de cobertura Lora, la majoria de proves s'han realitzat mitjançant un segon LoPy com a nano-gateway. El nano-gateway només permet comunicacions per un únic canal, per això els canals afegits tenen tots la mateixa freqüencia. Amb una comunicació amb un gateway normal no caldrien les línies de codi de la 40 a la 47.
 
 Els paràmetres necessaris per a poder realitzar la connexió ABP són dev_addr, nwk_swkey i app_swkey, tots tres ens són donats per TTN en fer el registre del dispositiu i estan definits a l'arxiu config.py. Aquest arxiu també conté els valors TX, RX i baudrate per a la inicialització del gps i els valors per a la connexió OTAA.
+
 **NOTA** En crear la instància de Lora podríem definir més paràmetres, entre ells l'spread factor, per determinar la velocitat de la transmissió. El problema és que si creem la instància en mode "LoRaWAN" aquest paràmetre serà ignorat pel constructor i el deixarà en 7.
 
 _config.py_
