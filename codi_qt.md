@@ -1,3 +1,6 @@
+# Codi QT
+[Codi QT](https://github.com/AbelJimenezR/ProjecteIoT/tree/master/Qt)
+
 CONTRACK està programada amb el framework QT i fa servir qml per definir les interfícies d'usuari. 
 
 Estructura:
