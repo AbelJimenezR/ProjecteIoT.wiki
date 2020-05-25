@@ -1,6 +1,7 @@
 # LoPy nano-gateway
 
 * [Codi nano_gateway](https://github.com/AbelJimenezR/ProjecteIoT/tree/master/LoPy_nanogateway)
+
 La manera per transmetre dades amb Lora si no tenim cobertura, i no disposem d'un gateway que ens donaria aquesta cobertura, és crear el nostre propi nano-gateway. Un nano-gateway consisteix en un dispositiu amb connectivitat Lora que connectat a una xarxa wifi farà de punt de recepció i transmissió de dades. El dispositiu que hem fet servir per programar el nostre nano-gateway és un LoPy.
 
 L'estructura del programa és la següent.
