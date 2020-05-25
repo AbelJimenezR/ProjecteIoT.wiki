@@ -17,7 +17,7 @@ Aquest dispositiu s'ha fet servir per fer proves obtenint els mateixos resultats
 ***
 
 ### Programa principal
-Sobre el codi principal cortesia de [Jordi Binefa](https://github.com/jordibinefa), s'han hagut de fer algunes modificacions. Per poder connectar el dispositiu ttgo amb un nano-gateway s'han hagut de canviar les següents línies, ja que e nano-gateway és mono-canal.
+Sobre el codi principal, cortesia de [Jordi Binefa](https://github.com/jordibinefa), s'han hagut de fer algunes modificacions. Per poder connectar el dispositiu ttgo amb un nano-gateway s'han hagut de canviar les següents línies, ja que e nano-gateway és mono-canal.
 <p align="center">
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttgo/ttgoMain.png" />
 </p>
