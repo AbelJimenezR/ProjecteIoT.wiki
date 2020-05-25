@@ -1,4 +1,5 @@
 # Flux llista inicial
+[Codi](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/NodeRed/flux_llista_inicial.json)
 
 L'aplicació publica al tema "demanaInici" per realitzar una consulta a la base de dades.
 <p align="center">
