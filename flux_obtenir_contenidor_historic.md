@@ -1,4 +1,5 @@
 # Flux obtenir contenidor històric
+[Codi](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/NodeRed/flux_obtenir_contenidor_historic.json)
 
 Amb aquest flux recuperem un array de contenidors en funció de les variables publicades per l'aplicació al tema "demanaContenidorHistòric". Les variables corresponen a l'identificador del contenidor i l'identificador del transport. D'aquesta manera l'aplicació podrà traçar la ruta del contenidor al mapa.
 <p align="center">
