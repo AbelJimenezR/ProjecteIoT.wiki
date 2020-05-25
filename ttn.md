@@ -4,6 +4,8 @@
 * [Nova aplicació](#nova-aplicació)
 * [Nou dispositiu](#nou-dispositiu)
 * [Nou gateway](#nou-gateway)
+* [Visualització de dades](#visualització-de-dades)
+
 
 ***
 
@@ -73,3 +75,5 @@ També podem afegir com a dades adicionals la localització del nostre nano-gate
 </p>
 
 ***
+
+### Visualització de dades
