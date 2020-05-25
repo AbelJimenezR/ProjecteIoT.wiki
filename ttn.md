@@ -6,7 +6,7 @@ The Things Network és una xarxa de dades d'Internet de les coses que utilitza l
 * **Backend:** Enruta missatges des dels Nodes a l'Aplicació correcta, d’anada i tornada.
 * **Aplicació:** Es connecta als servidors de The Things Network per rebre’n missatges i enviar-los als diferents nodes.
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/tree/master/ttn/esquema.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/esquema.png" />
 </p>
 
 Per poder connectar-se a la xarxa LoraWan el primer que s'ha de fer és crear un compte d'usuari a [thethingsnetwork.org](https://www.thethingsnetwork.org/). Un cop el tenim  reat podem accedir a la consola per crear aplicacions i gateways.
