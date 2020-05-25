@@ -1,4 +1,5 @@
 # Flux nou contenidor
+[Codi](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/NodeRed/flux_llista_inicial.json)
 
 El node "nouContenidor" està escoltant a l'espera de que l'aplicació enviï alguna dada. L'aplicació empaqueta les dades en format json i després les converteix en un array de bytes per a la seva transmissió. En rebre-les, node-red les converteix en un objecte json i les envia a la base de dades.
 
