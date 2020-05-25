@@ -8,8 +8,6 @@
   * [Flux obtenir contenidor](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_obtenir_contenidor)
   * [Flux obtenir contenidor històric](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_obtenir_contenidor_historic)
   * [Flux Lora](https://github.com/AbelJimenezR/ProjecteIoT/wiki/flux_lora)
-
-
 * [Electrònica](https://github.com/AbelJimenezR/ProjecteIoT/wiki/electronica)
   * [LoPy](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy)
     * [bme280](https://github.com/AbelJimenezR/ProjecteIoT/wiki/bme280)
@@ -17,6 +15,6 @@
     * [GY-NEO6VM2](https://github.com/AbelJimenezR/ProjecteIoT/wiki/gy_neo6vm2)
   * [LoPy nano-gateway](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy_nanogateway)
   * [ttgo](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttgo)
-
+*[TTN - The Things Network](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttn)
 
 
