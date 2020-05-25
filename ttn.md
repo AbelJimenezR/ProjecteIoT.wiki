@@ -64,7 +64,9 @@ Si disposem del nostre propi gateway o nano-gateway i el volem fer servir amb TT
 </p>
 
 A "Gateway EUI" haurem d'introduir les dades proporcionades pel dispositiu LoPy que farem servir com a [nano-gateway](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy_nanogateway) i marcar la casella "I'm using the legacy packet forwarder".
+
 A Frequency Plan triarem Europa.
+
 També podem afegir com a dades adicionals la localització del nostre nano-gateway i especificar si la seva ubicació és interior o exterior.
 <p align="center" >
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearGateway2.png" width="500" />
