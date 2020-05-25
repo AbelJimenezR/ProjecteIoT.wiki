@@ -63,7 +63,7 @@ Si disposem del nostre propi gateway o nano-gateway i el volem fer servir amb TT
 <img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/crearGateway.png" width="500" />
 </p>
 
-A "Gateway EUI" haurem d'introduir les dades proporcionades pel dispositiu LoPy que farem servir com a nano-gateway.
+A "Gateway EUI" haurem d'introduir les dades proporcionades pel dispositiu LoPy que farem servir com a [nano-gateway](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy_nanogateway).
 
 
 ***
