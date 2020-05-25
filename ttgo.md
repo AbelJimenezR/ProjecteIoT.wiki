@@ -11,7 +11,7 @@ Aquest dispositiu s'ha fet servir per fer proves obtenint els mateixos resultats
 
 ### Pinout
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttgo/ttgopinout.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttgo/ttgopinout.jpg" />
 </p>
 
 ***
@@ -34,7 +34,7 @@ Per canviar l'spread factor s'ha de modificar la línia 505.
 Hem de modificar les següents línies canviant-les per les nostres dades de connexió a TTN.
 
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttgo/ttgoCredentials.jpg" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttgo/ttgoCredentials.png" />
 </p>
 
 
