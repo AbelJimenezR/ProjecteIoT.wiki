@@ -6,8 +6,8 @@ Aquest dispositiu s'ha fet servir per fer proves obtenint els mateixos resultats
 * [Pinout](#pinout)
 * [Arxius](#arxius)
   * [Programa principal](#programa-principal)
-  * [credentials.h](#credentials.h)
-  * [pinMapping.h](#pinmapping.h)
+  * [credentials.h](#credentials)
+  * [pinMapping.h](#pinmapping)
 * [Codis per a ttgo](https://github.com/AbelJimenezR/ProjecteIoT/tree/master/ttgo)
 
 ### Pinout
@@ -21,10 +21,10 @@ Aquest dispositiu s'ha fet servir per fer proves obtenint els mateixos resultats
 
 ***
 
-### credentials.h
+### credentials
 
 ***
 
-### pinMapping.h
+### pinMapping
 
 ***
