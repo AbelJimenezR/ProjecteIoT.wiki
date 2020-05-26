@@ -19,7 +19,7 @@ The Things Network és una xarxa de dades d'Internet de les coses que utilitza l
 <br></br>
 <br></br>
 <p align="center">
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/diagramaTTN.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/ttn/diagramaTTN2.png" />
 </p>
 
 ***
