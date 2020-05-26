@@ -75,7 +75,7 @@ La gestió de les comunicacions es fa mitjançant node-red. És qui gestiona les
 
 **Diagrama bàsic de funcionament**
 <p align="center"  >
-<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/diagrama1.png" />
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/diagramaBasic.png" />
 </p>
 
 
