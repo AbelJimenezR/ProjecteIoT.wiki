@@ -1,3 +1,3 @@
 <video controls preload> 
-    <source src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/video/sense%20t%C3%ADtol.webm"></source> 
+    <source src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/video/video1.webm"></source> 
 </video>
