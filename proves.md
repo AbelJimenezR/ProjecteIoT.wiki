@@ -1,3 +1,1 @@
-<video controls preload> 
-    <source src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/video/video1.webm"></source> 
-</video>
+<video src="https://github.com/AbelJimenezR/ProjecteIoT/tree/master/recursos/video" poster="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesManual/pantallaInici.png" width="320" height="200" controls preload></video>
