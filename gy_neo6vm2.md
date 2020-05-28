@@ -14,3 +14,6 @@ Descripció:
 - EEPROM d'apagada per guardar paràmetres de configuració
 - Indicador de senyal LED
 
+Per obtenir les dades del mòdul gps fem ús de la biblioteca [micropyGPS.py](https://github.com/AbelJimenezR/ProjecteIoT/tree/master/LoPy/lib)
+
+
