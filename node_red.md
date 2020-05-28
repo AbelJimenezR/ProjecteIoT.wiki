@@ -1,5 +1,9 @@
 # NODE-RED
 
+<p align="center"  >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoNodered.png" height="200" />
+</p>
+
 Node-red és emprat per realitzar la gestió de les connexions entre el dispositiu electrònic i l'aplicació CONTRACK via mqtt. Diferents fluxes controlen les peticions a la base de dades, en funció de les necessitats, i manipulen les dades obtingudes per enviar-les a l'aplicació en un format adient. 
 
 
