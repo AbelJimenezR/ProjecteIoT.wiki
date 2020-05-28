@@ -1,5 +1,9 @@
 # The Things Network
 
+<p align="center"  >
+<img src="https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/imatgesWInici/logoTTN.jpeg" height="300" />
+</p>
+
 * [Introducció](#introducció)
 * [Nova aplicació](#nova-aplicació)
 * [Nou dispositiu](#nou-dispositiu)
