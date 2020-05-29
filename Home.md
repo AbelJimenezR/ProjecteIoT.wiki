@@ -89,7 +89,7 @@ _The data from the device is sent to the backend of "The Things Network"._
 
 La gestión de las comunicaciones se realiza mediante node-red. Se encarga de de tramitar las peticiones a la base de datos de los temas publicados por mqtt.
 
-_Communications management is done through node-network. It is responsible for processing requests to the database of topics published by mqtt._
+_Communications management is done through node-red. It is responsible for processing requests to the database of topics published by mqtt._
 
 <br></br>
 <p align="center"  >
