@@ -16,7 +16,7 @@
   * [LoPy nano-gateway](https://github.com/AbelJimenezR/ProjecteIoT/wiki/lopy_nanogateway)
   * [ttgo](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttgo)
 * [TTN - The Things Network](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttn)
-* [Vídeo funcionament](https://github.com/AbelJimenezR/ProjecteIoT/wiki/proves)
+* [Vídeo funcionament](https://youtu.be/rGHv_c6uBg0)
 * [Presentació](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/PRESENTACI%C3%93_IOT.pdf)
 * [Brochure](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/CONTRACK_Brochure.pdf)
 
