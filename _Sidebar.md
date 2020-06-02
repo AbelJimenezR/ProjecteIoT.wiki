@@ -18,5 +18,5 @@
 * [TTN - The Things Network](https://github.com/AbelJimenezR/ProjecteIoT/wiki/ttn)
 * [Proves](https://github.com/AbelJimenezR/ProjecteIoT/wiki/proves)
 * [Presentació](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/PRESENTACI%C3%93_ABEL_JIMENEZ_RODRIGUEZ.pdf)
-* [Brochure]()
+* [Brochure](https://github.com/AbelJimenezR/ProjecteIoT/blob/master/recursos/CONTRACK_Brochure.pdf)
 
